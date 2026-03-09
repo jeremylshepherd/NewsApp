@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/jeremylshepherd/main_dev/IT7024/CourseDownlaodables/M8/NewsApp/NewsApp/obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/jeremylshepherd/main_dev/IT7024/CourseDownlaodables/M8/NewsApp/NewsApp/bin/Debug/net10.0-maccatalyst/maccatalyst-arm64/NewsApp.app

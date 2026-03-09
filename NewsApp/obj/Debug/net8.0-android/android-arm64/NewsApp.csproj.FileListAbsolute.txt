@@ -1,0 +1,5 @@
+/Users/jeremylshepherd/main_dev/IT7024/CourseDownlaodables/M8/NewsApp/NewsApp/obj/Debug/net8.0-android/android-arm64/NewsApp.csproj.AssemblyReference.cache
+/Users/jeremylshepherd/main_dev/IT7024/CourseDownlaodables/M8/NewsApp/NewsApp/obj/Debug/net8.0-android/android-arm64/NewsApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeremylshepherd/main_dev/IT7024/CourseDownlaodables/M8/NewsApp/NewsApp/obj/Debug/net8.0-android/android-arm64/NewsApp.AssemblyInfoInputs.cache
+/Users/jeremylshepherd/main_dev/IT7024/CourseDownlaodables/M8/NewsApp/NewsApp/obj/Debug/net8.0-android/android-arm64/NewsApp.AssemblyInfo.cs
+/Users/jeremylshepherd/main_dev/IT7024/CourseDownlaodables/M8/NewsApp/NewsApp/obj/Debug/net8.0-android/android-arm64/NewsApp.csproj.CoreCompileInputs.cache

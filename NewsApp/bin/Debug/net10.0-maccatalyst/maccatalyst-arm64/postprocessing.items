@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_PostProcessingItem Include="NewsApp.app/Contents/MacOS/NewsApp">
+      <IsAppExtension>false</IsAppExtension>
+      <BCSymbolMapName>NewsApp.bcsymbolmap</BCSymbolMapName>
+      <NoDSymUtil>true</NoDSymUtil>
+      <dSYMSourcePathExists>false</dSYMSourcePathExists>
+      <NoSymbolStrip>true</NoSymbolStrip>
+      <dSYMInfoPlistRelativePath>NewsApp.app.dSYM\Contents\Info.plist</dSYMInfoPlistRelativePath>
+      <SymbolFile>/Users/jeremylshepherd/main_dev/IT7024/CourseDownlaodables/M8/NewsApp/NewsApp/obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/mtouch-symbols.list</SymbolFile>
+      <DSymName>NewsApp.app.dSYM</DSymName>
+      <SourceProjectPath>/Users/jeremylshepherd/main_dev/IT7024/CourseDownlaodables/M8/NewsApp/NewsApp</SourceProjectPath>
+      <IsXPCService></IsXPCService>
+    </_PostProcessingItem>
+  </ItemGroup>
+</Project>
